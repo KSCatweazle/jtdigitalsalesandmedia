@@ -682,58 +682,58 @@ footer .wrap.ft{display:block;text-align:left}
 }
 
 /* Ruhiger, weniger „generiert“: Deko, Glow, Kästen und Versalien zurückgenommen */
-.hero::before,.s-check::after,.c-hero::after{display:none!important}
-.hero,.rk-hero{background:none}
-.eyebrow,.hero .eyebrow,.s-check .eyebrow{text-transform:none;letter-spacing:0;font:600 1rem "Source Sans 3",system-ui,sans-serif;margin-bottom:.6rem}
-.s-photo,.s-offer,.hero-photo,.rv-phone,.c-offer{box-shadow:none}
-.hdr-link{box-shadow:none}
-.stoerer-neu{animation:none!important}
-.panel,.prod,.s-offer,.lp-sec,.rl-box,.rl-table-wrap,.rl-checkline,.s-photo,.portrait,.faq-box,.rk-test{border-radius:8px}
-.s-badge{border-radius:4px}
+body:not(.pg-leistungen) .hero::before,body:not(.pg-leistungen) .s-check::after,body:not(.pg-leistungen) .c-hero::after{display:none!important}
+body:not(.pg-leistungen) .hero,body:not(.pg-leistungen) .rk-hero{background:none}
+body:not(.pg-leistungen) .eyebrow,body:not(.pg-leistungen) .hero .eyebrow,body:not(.pg-leistungen) .s-check .eyebrow{text-transform:none;letter-spacing:0;font:600 1rem "Source Sans 3",system-ui,sans-serif;margin-bottom:.6rem}
+body:not(.pg-leistungen) .s-photo,body:not(.pg-leistungen) .s-offer,body:not(.pg-leistungen) .hero-photo,body:not(.pg-leistungen) .rv-phone,body:not(.pg-leistungen) .c-offer{box-shadow:none}
+body:not(.pg-leistungen) .hdr-link{box-shadow:none}
+body:not(.pg-leistungen) .stoerer-neu{animation:none!important}
+body:not(.pg-leistungen) .panel,body:not(.pg-leistungen) .prod,body:not(.pg-leistungen) .s-offer,body:not(.pg-leistungen) .lp-sec,body:not(.pg-leistungen) .rl-box,body:not(.pg-leistungen) .rl-table-wrap,body:not(.pg-leistungen) .rl-checkline,body:not(.pg-leistungen) .s-photo,body:not(.pg-leistungen) .portrait,body:not(.pg-leistungen) .faq-box,body:not(.pg-leistungen) .rk-test{border-radius:8px}
+body:not(.pg-leistungen) .s-badge{border-radius:4px}
 /* Leistungskacheln Startseite: Liste statt Kästen */
-.s-svc{gap:1.6rem 2rem}
-.s-svc a{background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;padding:1rem 0 0}
-.s-svc a:hover{transform:none;border-top-color:var(--brand)}
-.s-svc .s-ico{display:none}
-.s-svc h3{margin-bottom:.35rem}
+body:not(.pg-leistungen) .s-svc{gap:1.6rem 2rem}
+body:not(.pg-leistungen) .s-svc a{background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;padding:1rem 0 0}
+body:not(.pg-leistungen) .s-svc a:hover{transform:none;border-top-color:var(--brand)}
+body:not(.pg-leistungen) .s-svc .s-ico{display:none}
+body:not(.pg-leistungen) .s-svc h3{margin-bottom:.35rem}
 /* Leistungsseite: keine Symbol-Quadrate */
-.prod .sh-ico,.lp-sum .sh-ico{display:none}
-.lp-sum{grid-template-columns:minmax(0,1fr) auto auto}
-@media(max-width:44rem){.lp-sum{grid-template-columns:minmax(0,1fr) auto}.lp-price{grid-column:1;grid-row:2}.lp-chev{grid-column:2;grid-row:1/3}}
-.lp-sec[open]{border-color:var(--line)}
+body:not(.pg-leistungen) .prod .sh-ico,body:not(.pg-leistungen) .lp-sum .sh-ico{display:none}
+body:not(.pg-leistungen) .lp-sum{grid-template-columns:minmax(0,1fr) auto auto}
+@media(max-width:44rem){body:not(.pg-leistungen) .lp-sum{grid-template-columns:minmax(0,1fr) auto}body:not(.pg-leistungen) .lp-price{grid-column:1;grid-row:2}body:not(.pg-leistungen) .lp-chev{grid-column:2;grid-row:1/3}}
+body:not(.pg-leistungen) .lp-sec[open]{border-color:var(--line)}
 /* Störer und Abzeichen schlichter */
-.stoerer-neu{border-radius:4px}
-.tag-neu,.nav-badge{border-radius:4px}
+body:not(.pg-leistungen) .stoerer-neu{border-radius:4px}
+body:not(.pg-leistungen) .tag-neu,body:not(.pg-leistungen) .nav-badge{border-radius:4px}
 
 /* Weiter reduziert */
-h1 span+span,.hero h1 span+span,.s-hero h1 span+span,.rl-hero h1 span+span{color:inherit}
-.s-check .s-offer{background:transparent;color:var(--brand-ink);border:0;border-left:2px solid rgba(8,38,43,.3);border-radius:0;padding:.4rem 0 .4rem 2.2rem}
-.s-check .s-offer h3{color:var(--brand-ink)}
-.s-check .s-badge{background:rgba(8,38,43,.12);color:var(--brand-ink)}
-.s-check .s-price{color:var(--brand-ink)}
-.s-check .s-price small{color:rgba(8,38,43,.75)}
-.s-check .s-offer li::before{border-color:var(--brand-ink)}
-.s-check .s-offer .btn{background:var(--brand-ink);border-color:var(--brand-ink);color:#fff}
-@media(max-width:55.99rem){.s-check .s-offer{border-left:0;border-top:2px solid rgba(8,38,43,.3);padding:1.6rem 0 0}}
-.s-me img{border:0}
-.rl-checkline-sec{padding:2.5rem 0 0}
-.rl-checkp{margin:0;max-width:none;color:var(--muted)}
-.rl-checkp strong{color:var(--ink)}
+body:not(.pg-leistungen) h1 span+span,body:not(.pg-leistungen) .hero h1 span+span,body:not(.pg-leistungen) .s-hero h1 span+span,body:not(.pg-leistungen) .rl-hero h1 span+span{color:inherit}
+body:not(.pg-leistungen) .s-check .s-offer{background:transparent;color:var(--brand-ink);border:0;border-left:2px solid rgba(8,38,43,.3);border-radius:0;padding:.4rem 0 .4rem 2.2rem}
+body:not(.pg-leistungen) .s-check .s-offer h3{color:var(--brand-ink)}
+body:not(.pg-leistungen) .s-check .s-badge{background:rgba(8,38,43,.12);color:var(--brand-ink)}
+body:not(.pg-leistungen) .s-check .s-price{color:var(--brand-ink)}
+body:not(.pg-leistungen) .s-check .s-price small{color:rgba(8,38,43,.75)}
+body:not(.pg-leistungen) .s-check .s-offer li::before{border-color:var(--brand-ink)}
+body:not(.pg-leistungen) .s-check .s-offer .btn{background:var(--brand-ink);border-color:var(--brand-ink);color:#fff}
+@media(max-width:55.99rem){body:not(.pg-leistungen) .s-check .s-offer{border-left:0;border-top:2px solid rgba(8,38,43,.3);padding:1.6rem 0 0}}
+body:not(.pg-leistungen) .s-me img{border:0}
+body:not(.pg-leistungen) .rl-checkline-sec{padding:2.5rem 0 0}
+body:not(.pg-leistungen) .rl-checkp{margin:0;max-width:none;color:var(--muted)}
+body:not(.pg-leistungen) .rl-checkp strong{color:var(--ink)}
 
 /* Reduzierung auf allen Seiten */
-.badge{border-radius:4px}
-.switch,.switch a{border-radius:6px!important}
-.tags li,.tags.big li,.tags.sm li{border-radius:6px}
-.ab-jump a{border-radius:6px!important}
+body:not(.pg-leistungen) .badge{border-radius:4px}
+body:not(.pg-leistungen) .switch,body:not(.pg-leistungen) .switch a{border-radius:6px!important}
+body:not(.pg-leistungen) .tags li,body:not(.pg-leistungen) .tags.big li,body:not(.pg-leistungen) .tags.sm li{border-radius:6px}
+body:not(.pg-leistungen) .ab-jump a{border-radius:6px!important}
 /* Agenturen: Formel ohne bunte Kästen */
-.pill,.pill.hi,.pill.res{background:transparent;border:0;border-left:3px solid var(--line);border-radius:0;padding:.3rem 0 .3rem 1rem;color:var(--ink)}
-.pill.hi{border-left-color:var(--brand)}
-.pill.hi span{color:var(--muted);opacity:1}
-.op{color:var(--muted)}
-#ag-problem .panel{background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;padding:1rem 0 0}
-.panel.featured,.cmp>.cmp-yes{border:1px solid var(--line)}
+body:not(.pg-leistungen) .pill,body:not(.pg-leistungen) .pill.hi,body:not(.pg-leistungen) .pill.res{background:transparent;border:0;border-left:3px solid var(--line);border-radius:0;padding:.3rem 0 .3rem 1rem;color:var(--ink)}
+body:not(.pg-leistungen) .pill.hi{border-left-color:var(--brand)}
+body:not(.pg-leistungen) .pill.hi span{color:var(--muted);opacity:1}
+body:not(.pg-leistungen) .op{color:var(--muted)}
+body:not(.pg-leistungen) #ag-problem .panel{background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;padding:1rem 0 0}
+body:not(.pg-leistungen) .panel.featured,body:not(.pg-leistungen) .cmp>.cmp-yes{border:1px solid var(--line)}
 /* Ablauf: Empfehlung ohne Leuchtrahmen */
-.rec{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:6px;background:transparent}
+body:not(.pg-leistungen) .rec{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:6px;background:transparent}
 /* Regiokompass */
-.rk-test{border:1px solid var(--line);background:transparent}
-.rk-stores{border:0;padding:0;border-radius:0}
+body:not(.pg-leistungen) .rk-test{border:1px solid var(--line);background:transparent}
+body:not(.pg-leistungen) .rk-stores{border:0;padding:0;border-radius:0}

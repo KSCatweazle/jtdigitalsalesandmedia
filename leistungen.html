@@ -25,7 +25,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261218b">
+<link rel="stylesheet" href="style.css?v=20261218c">
 <style>
 .sh-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0 .4rem}
 .sh-filter button{font:600 .98rem "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;cursor:pointer}
@@ -69,14 +69,12 @@
 <div class="wrap">
 <h1 class="pg-h">Leistungen &amp; Produkte</h1>
 <p>Legen Sie alles, was Sie interessiert, in Ihre Anfrage. Mit einem Klick schicken Sie mir Ihre Auswahl, und ich melde mich mit einem passenden Vorschlag. Unverbindlich.</p>
+<p class="lp-hint">Öffnen Sie einen Bereich, um alle Angebote und Preise zu sehen.</p>
 
 <div class="tabpane" data-pane="unternehmen">
-<div class="sh-filter" role="group" style="margin-top:.4rem" aria-label="Kategorie filtern">
-<button type="button" class="on" data-f="alle">Alle</button><button type="button" data-f="web">Webprojekte</button><button type="button" data-f="reels">Reel-Schnitt</button><button type="button" data-f="sofort">Sofort-Pakete</button>
-</div>
-
-<div class="sh-group" data-g="web">
-<div class="sh-head" id="webprojekte"><h3>Webprojekte</h3><p>Komplett umgesetzt, mit festem Ansprechpartner. Erstgespräch kostenlos.</p></div>
+<details class="lp-sec" id="webprojekte">
+<summary class="lp-sum"><span class="sh-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v12H3z"/><path d="M8 21h8M12 17v4"/></svg></span><span class="lp-txt"><span class="lp-title">Webprojekte</span><span class="lp-sub">Neue Website, Onlineshop, Relaunch und Social Media – komplett umgesetzt, mit festem Ansprechpartner.</span></span><span class="lp-price">Preis nach Angebot</span><span class="lp-chev" aria-hidden="true"></span></summary>
+<div class="lp-body">
 <div class="pgrid sh-grid">
 <article class="panel prod sh-card" data-item="Neue Website">
 <div class="sh-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v12H3z"/><path d="M8 21h8M12 17v4"/></svg></div>
@@ -109,9 +107,11 @@
 </article>
 </div>
 </div>
+</details>
 
-<div class="sh-group" data-g="reels" id="reels">
-<div class="sh-head"><h3>Reel-Schnitt <span class="tag-neu">Neu</span></h3><p>Sie filmen. Wir schneiden.</p></div>
+<details class="lp-sec" id="reels">
+<summary class="lp-sum"><span class="sh-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9.5v5l4-2.5z"/></svg></span><span class="lp-txt"><span class="lp-title">Reel-Schnitt <span class="tag-neu">Neu</span></span><span class="lp-sub">Sie filmen. Wir schneiden. Aus Ihren Handyclips werden fertige Reels, fertig in 3 Werktagen.</span></span><span class="lp-price">Erstes Reel 25 €</span><span class="lp-chev" aria-hidden="true"></span></summary>
+<div class="lp-body">
 <div class="rl-grid">
 <div class="rl-col">
 <p class="rl-intro">Kein Schnittprogramm, keine Stunden am Handy. Sie schicken uns Ihre Clips, wir machen daraus Reels, die man sich bis zum Ende anschaut. Für Betriebe, Vereine und Creator – aus Main-Tauber &amp; Hohenlohe und überall sonst.</p>
@@ -152,9 +152,11 @@
 </div>
 </div>
 </div>
+</details>
 
-<div class="sh-group" data-g="sofort">
-<div class="sh-head" id="sofort-pakete"><h3>Sofort-Pakete</h3><p>Schnell starten, zugeschnitten auf Ihren Betrieb. Ohne Folgeauftrag.</p></div>
+<details class="lp-sec" id="sofort-pakete">
+<summary class="lp-sum"><span class="sh-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></span><span class="lp-txt"><span class="lp-title">Sofort-Pakete</span><span class="lp-sub">Website-Check, Instagram-Jahresplaner, fertige Postings und Set – zum Festpreis, ohne Angebotsrunde.</span></span><span class="lp-price">Festpreise ab 39,99 €</span><span class="lp-chev" aria-hidden="true"></span></summary>
+<div class="lp-body">
 <div class="pgrid sh-grid">
 <article class="panel prod sh-card" data-item="Website-Check">
 <span class="badge sh-badge">Einführungsangebot</span><div class="sh-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.3-4.3"/><path d="m8.5 11 1.8 1.8 3.2-3.4"/></svg></div>
@@ -188,6 +190,7 @@
 </article>
 </div>
 </div>
+</details>
 
 <p class="incl"><strong>Immer inklusive:</strong> Persönliche Beratung, ein fester Ansprechpartner und keine versteckten Kosten.</p>
 <div class="fit">
@@ -243,7 +246,7 @@ go.href='/kontakt?auswahl='+encodeURIComponent(s.join('|'))}
 document.querySelectorAll('.prod .pick').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.prod'),on=!c.classList.contains('sel');c.classList.toggle('sel',on);b.setAttribute('aria-pressed',on);b.textContent=on?'\u2713 Hinzugefügt':'+ Zur Anfrage';upd()})});
 })();
 (function(){var mq=window.matchMedia('(max-width:44rem)');function sync(){document.querySelectorAll('details.stp').forEach(function(d){d.open=!mq.matches})}sync();if(mq.addEventListener)mq.addEventListener('change',sync)})();
-(function(){var fb=document.querySelectorAll('.sh-filter button'),gs=document.querySelectorAll('.sh-group');fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.classList.toggle('on',x===b)});gs.forEach(function(g){g.hidden=b.dataset.f!=='alle'&&g.dataset.g!==b.dataset.f})})})})();
+(function(){function op(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(function(){d.scrollIntoView({block:'start'})},30)}}op();window.addEventListener('hashchange',op)})();
 </script>
   <script data-goatcounter="https://jtdsm.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

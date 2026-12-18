@@ -680,3 +680,27 @@ footer .wrap.ft{display:block;text-align:left}
 .rl-one .rl-table td:last-child .btn{display:block;width:100%;text-align:center}
 .rl-one .rl-pop th{box-shadow:none}
 }
+
+/* Ruhiger, weniger „generiert“: Deko, Glow, Kästen und Versalien zurückgenommen */
+.hero::before,.s-check::after,.c-hero::after{display:none!important}
+.hero,.rk-hero{background:none}
+.eyebrow,.hero .eyebrow,.s-check .eyebrow{text-transform:none;letter-spacing:0;font:600 1rem "Source Sans 3",system-ui,sans-serif;margin-bottom:.6rem}
+.s-photo,.s-offer,.hero-photo,.rv-phone,.c-offer{box-shadow:none}
+.hdr-link{box-shadow:none}
+.stoerer-neu{animation:none!important}
+.panel,.prod,.s-offer,.lp-sec,.rl-box,.rl-table-wrap,.rl-checkline,.s-photo,.portrait,.faq-box,.rk-test{border-radius:8px}
+.s-badge{border-radius:4px}
+/* Leistungskacheln Startseite: Liste statt Kästen */
+.s-svc{gap:1.6rem 2rem}
+.s-svc a{background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;padding:1rem 0 0}
+.s-svc a:hover{transform:none;border-top-color:var(--brand)}
+.s-svc .s-ico{display:none}
+.s-svc h3{margin-bottom:.35rem}
+/* Leistungsseite: keine Symbol-Quadrate */
+.prod .sh-ico,.lp-sum .sh-ico{display:none}
+.lp-sum{grid-template-columns:minmax(0,1fr) auto auto}
+@media(max-width:44rem){.lp-sum{grid-template-columns:minmax(0,1fr) auto}.lp-price{grid-column:1;grid-row:2}.lp-chev{grid-column:2;grid-row:1/3}}
+.lp-sec[open]{border-color:var(--line)}
+/* Störer und Abzeichen schlichter */
+.stoerer-neu{border-radius:4px}
+.tag-neu,.nav-badge{border-radius:4px}

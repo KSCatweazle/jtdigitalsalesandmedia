@@ -704,3 +704,18 @@ footer .wrap.ft{display:block;text-align:left}
 /* Störer und Abzeichen schlichter */
 .stoerer-neu{border-radius:4px}
 .tag-neu,.nav-badge{border-radius:4px}
+
+/* Weiter reduziert */
+h1 span+span,.hero h1 span+span,.s-hero h1 span+span,.rl-hero h1 span+span{color:inherit}
+.s-check .s-offer{background:transparent;color:var(--brand-ink);border:0;border-left:2px solid rgba(8,38,43,.3);border-radius:0;padding:.4rem 0 .4rem 2.2rem}
+.s-check .s-offer h3{color:var(--brand-ink)}
+.s-check .s-badge{background:rgba(8,38,43,.12);color:var(--brand-ink)}
+.s-check .s-price{color:var(--brand-ink)}
+.s-check .s-price small{color:rgba(8,38,43,.75)}
+.s-check .s-offer li::before{border-color:var(--brand-ink)}
+.s-check .s-offer .btn{background:var(--brand-ink);border-color:var(--brand-ink);color:#fff}
+@media(max-width:55.99rem){.s-check .s-offer{border-left:0;border-top:2px solid rgba(8,38,43,.3);padding:1.6rem 0 0}}
+.s-me img{border:0}
+.rl-checkline-sec{padding:2.5rem 0 0}
+.rl-checkp{margin:0;max-width:none;color:var(--muted)}
+.rl-checkp strong{color:var(--ink)}

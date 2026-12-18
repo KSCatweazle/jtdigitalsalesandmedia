@@ -647,3 +647,36 @@ footer .wrap.ft{display:block;text-align:left}
 .lp-sub{font-size:.92rem}
 .lp-body{padding:.2rem 1rem 1.4rem}
 }
+
+/* Reel-Abschnitt einspaltig, Tabelle breit */
+.rl-one{margin-top:1.4rem}
+.rl-one .rl-intro{max-width:52rem}
+.rl-one .rl-h{margin:1.8rem 0 .5rem}
+.rl-one .rl-table-wrap{max-width:none}
+.rl-one .rl-table{min-width:32rem}
+.rl-one .rl-table th,.rl-one .rl-table td{padding:1.15rem 1.5rem}
+.rl-one .rl-table thead th{padding-top:.9rem;padding-bottom:.9rem}
+.rl-one .rl-table tbody th{font-size:1.1rem}
+.rl-one .rl-table td{font-size:1.05rem}
+.rl-one .rl-table .rl-price{font-size:1.45rem}
+.rl-one .rl-table .btn{padding:.6rem 1.3rem;font-size:1rem}
+.rl-box-row{max-width:none;display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}
+.rl-box-row h3{margin-bottom:.2rem}
+.rl-box-row p{margin:0}
+@media(max-width:44rem){.rl-one .rl-table th,.rl-one .rl-table td{padding:.95rem 1.1rem}.rl-one .rl-table .rl-price{font-size:1.25rem}}
+@media(max-width:44rem){
+.rl-one .rl-swipe{display:none}
+.rl-one .rl-table-wrap{overflow:visible;border:0;background:none}
+.rl-one .rl-table{min-width:0;display:block}
+.rl-one .rl-table thead{display:none}
+.rl-one .rl-table tbody{display:grid;gap:.7rem}
+.rl-one .rl-table tr{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.15rem 1rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.rl-one .rl-table tr.rl-pop{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 12%,var(--surface))}
+.rl-one .rl-table th,.rl-one .rl-table td{display:block;padding:0;border:0;white-space:normal;text-align:left}
+.rl-one .rl-table tbody th{grid-column:1;grid-row:1;font-size:1.1rem}
+.rl-one .rl-table td:nth-of-type(1){grid-column:1;grid-row:2;color:var(--muted);font-size:.95rem}
+.rl-one .rl-table .rl-price{grid-column:2;grid-row:1/3;font-size:1.5rem}
+.rl-one .rl-table td:last-child{grid-column:1/-1;grid-row:3;margin-top:.7rem;text-align:left}
+.rl-one .rl-table td:last-child .btn{display:block;width:100%;text-align:center}
+.rl-one .rl-pop th{box-shadow:none}
+}

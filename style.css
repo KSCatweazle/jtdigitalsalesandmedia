@@ -719,3 +719,21 @@ h1 span+span,.hero h1 span+span,.s-hero h1 span+span,.rl-hero h1 span+span{color
 .rl-checkline-sec{padding:2.5rem 0 0}
 .rl-checkp{margin:0;max-width:none;color:var(--muted)}
 .rl-checkp strong{color:var(--ink)}
+
+/* Reduzierung auf allen Seiten */
+.badge{border-radius:4px}
+.switch,.switch a{border-radius:6px!important}
+.tags li,.tags.big li,.tags.sm li{border-radius:6px}
+.ab-jump a{border-radius:6px!important}
+/* Agenturen: Formel ohne bunte Kästen */
+.pill,.pill.hi,.pill.res{background:transparent;border:0;border-left:3px solid var(--line);border-radius:0;padding:.3rem 0 .3rem 1rem;color:var(--ink)}
+.pill.hi{border-left-color:var(--brand)}
+.pill.hi span{color:var(--muted);opacity:1}
+.op{color:var(--muted)}
+#ag-problem .panel{background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;padding:1rem 0 0}
+.panel.featured,.cmp>.cmp-yes{border:1px solid var(--line)}
+/* Ablauf: Empfehlung ohne Leuchtrahmen */
+.rec{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:6px;background:transparent}
+/* Regiokompass */
+.rk-test{border:1px solid var(--line);background:transparent}
+.rk-stores{border:0;padding:0;border-radius:0}

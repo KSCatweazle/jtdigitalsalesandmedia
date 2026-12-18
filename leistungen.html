@@ -25,14 +25,15 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261218">
+<link rel="stylesheet" href="style.css?v=20261218b">
 <style>
 .sh-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0 .4rem}
 .sh-filter button{font:600 .98rem "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;cursor:pointer}
 .sh-filter button.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
-.sh-group{margin-top:1.8rem}
+.sh-group{margin-top:3.2rem}
+.sh-group:first-of-type{margin-top:1.8rem}
 .sh-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2rem 1.5rem;border-bottom:1px solid var(--line);padding-bottom:.7rem;margin-bottom:1.1rem}
-.sh-head h3{font-size:clamp(1.3rem,2.4vw,1.6rem);margin:0}
+.sh-head h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:700;margin:0}
 .sh-head p{margin:0;color:var(--muted);font-size:.98rem}
 .sh-grid{grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr))}
 .sh-card{position:relative;padding-top:1.3rem}
@@ -71,7 +72,7 @@
 
 <div class="tabpane" data-pane="unternehmen">
 <div class="sh-filter" role="group" style="margin-top:.4rem" aria-label="Kategorie filtern">
-<button type="button" class="on" data-f="alle">Alle</button><button type="button" data-f="web">Webprojekte</button><button type="button" data-f="sofort">Sofort-Pakete</button>
+<button type="button" class="on" data-f="alle">Alle</button><button type="button" data-f="web">Webprojekte</button><button type="button" data-f="reels">Reel-Schnitt</button><button type="button" data-f="sofort">Sofort-Pakete</button>
 </div>
 
 <div class="sh-group" data-g="web">
@@ -111,15 +112,23 @@
 
 <div class="sh-group" data-g="reels" id="reels">
 <div class="sh-head"><h3>Reel-Schnitt <span class="tag-neu">Neu</span></h3><p>Sie filmen. Wir schneiden.</p></div>
+<div class="rl-grid">
+<div class="rl-col">
 <p class="rl-intro">Kein Schnittprogramm, keine Stunden am Handy. Sie schicken uns Ihre Clips, wir machen daraus Reels, die man sich bis zum Ende anschaut. Für Betriebe, Vereine und Creator – aus Main-Tauber &amp; Hohenlohe und überall sonst.</p>
-
 <h4 class="rl-h">In 3 Schritten zum fertigen Reel.</h4>
 <ol class="s-steps rl-steps">
 <li><strong>Clips aufnehmen</strong><span>Mit dem Handy, im Hochformat. Unsere Drehanleitung zeigt Ihnen, worauf es ankommt.</span></li>
 <li><strong>Wir schneiden</strong><span>Mit Untertiteln, Musik und einem Einstieg, bei dem niemand weiterwischt.</span></li>
 <li><strong>Sie posten</strong><span>Nach spätestens 3 Werktagen ist Ihr Reel fertig – inklusive einer Korrekturschleife.</span></li>
 </ol>
-
+<h4 class="rl-h rl-faq-h">Häufige Fragen zum Reel-Schnitt</h4>
+<div class="faq rl-faq">
+<details><summary>Ich kann nicht filmen.</summary><p>Müssen Sie auch nicht. Sie bekommen von uns eine einfache Drehanleitung.</p></details>
+<details><summary>Was, wenn’s mir nicht gefällt?</summary><p>Eine Korrekturschleife ist bei jedem Reel inklusive.</p></details>
+<details><summary>Muss ich ein Abo abschließen?</summary><p>Nein. Sie kaufen ein einzelnes Reel oder ein Paket – ohne Laufzeit, ohne Kündigung.</p></details>
+</div>
+</div>
+<div class="rl-col">
 <h4 class="rl-h">Je mehr Reels, desto günstiger.</h4>
 <p class="rl-intro">Kein Abo, keine Laufzeit. Sie zahlen einmal – für ein einzelnes Reel oder ein Paket. Ihr erstes Reel gibt es einmalig zum Testpreis von 25 €.</p>
 <p class="rl-swipe" aria-hidden="true">Tabelle seitlich wischen, um anzufragen →</p>
@@ -135,18 +144,12 @@
 </table>
 </div>
 <p class="rl-incl"><strong>Immer dabei:</strong> Schnitt, Untertitel, Musik, eine Korrekturschleife.</p>
-
-<h4 class="rl-h">Häufige Fragen zum Reel-Schnitt</h4>
-<div class="faq rl-faq">
-<details><summary>Ich kann nicht filmen.</summary><p>Müssen Sie auch nicht. Sie bekommen von uns eine einfache Drehanleitung.</p></details>
-<details><summary>Was, wenn’s mir nicht gefällt?</summary><p>Eine Korrekturschleife ist bei jedem Reel inklusive.</p></details>
-<details><summary>Muss ich ein Abo abschließen?</summary><p>Nein. Sie kaufen ein einzelnes Reel oder ein Paket – ohne Laufzeit, ohne Kündigung.</p></details>
-</div>
-
 <div class="rl-box">
 <h3>Testen Sie es mit einem Reel.</h3>
 <p>25 €, kein Abo. Gefällt es Ihnen, machen wir weiter.</p>
 <a class="btn" href="mailto:info@jt-dsm.com?subject=Reel-Schnitt%20Anfrage" data-goatcounter-click="reels-jetzt-anfragen">Jetzt anfragen</a>
+</div>
+</div>
 </div>
 </div>
 

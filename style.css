@@ -604,3 +604,18 @@ footer .wrap.ft{display:block;text-align:left}
 .sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .rl-swipe{display:none}
 @media(max-width:44rem){.rl-swipe{display:block;margin:0 0 .5rem;font-size:.85rem;color:var(--brand);font-weight:600}}
+
+/* Reel-Block zweispaltig */
+.rl-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem 3rem;align-items:start}
+@media(min-width:60rem){.rl-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.rl-col>:first-child{margin-top:0}
+.rl-grid .rl-h{margin:1.8rem 0 .9rem}
+.rl-grid .rl-col>.rl-h:first-child{margin-top:0}
+.rl-grid .rl-steps{grid-template-columns:1fr!important;gap:.6rem}
+.rl-grid .rl-steps li{display:grid;grid-template-columns:2.2rem 1fr;column-gap:.9rem;padding:.9rem 1rem}
+.rl-grid .rl-steps li::before{grid-row:span 2;margin:0}
+.rl-grid .rl-table-wrap,.rl-grid .rl-faq,.rl-grid .rl-box{max-width:none}
+.rl-grid .rl-table{min-width:28rem}
+.rl-grid .rl-box{margin-top:1.6rem}
+@media(max-width:59.99rem){.rl-grid{display:flex;flex-direction:column;gap:0}.rl-col{display:contents}.rl-faq-h,.rl-grid .rl-faq{order:2}.rl-grid .rl-faq-h{margin-top:2rem}}
+@media(max-width:59.99rem){.rl-grid>.rl-col>*{min-width:0;max-width:100%}}

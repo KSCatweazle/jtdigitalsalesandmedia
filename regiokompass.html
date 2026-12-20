@@ -83,7 +83,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classLi
 
 (function(){var mq=window.matchMedia('(max-width:44rem)');function sync(){document.querySelectorAll('details.stp').forEach(function(d){d.open=!mq.matches})}sync();if(mq.addEventListener)mq.addEventListener('change',sync)})();
 </script>
-  <script data-goatcounter="https://jtdsm.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script>
+/* GoatCounter: eigene Besuche nicht zählen. Einmal ?intern=an aufrufen = dieser Browser wird nicht mehr gezählt, ?intern=aus = wieder zählen. */
+(function(){var k='jt-intern';try{var q=location.search;if(/[?&]intern=an\b/.test(q)){localStorage.setItem(k,'1');alert('Ihre eigenen Besuche werden in diesem Browser ab jetzt nicht mehr gezählt.')}else if(/[?&]intern=aus\b/.test(q)){localStorage.removeItem(k);alert('Ihre Besuche werden in diesem Browser wieder gezählt.')}if(localStorage.getItem(k)==='1')return}catch(e){}
+var s=document.createElement('script');s.async=true;s.src='//gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://jtdsm.goatcounter.com/count');document.body.appendChild(s)})();
+</script>
 </body>
 </html>

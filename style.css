@@ -737,3 +737,46 @@ body:not(.pg-leistungen) .rec{border:1px solid var(--line);border-left:3px solid
 /* Regiokompass */
 body:not(.pg-leistungen) .rk-test{border:1px solid var(--line);background:transparent}
 body:not(.pg-leistungen) .rk-stores{border:0;padding:0;border-radius:0}
+
+/* Aufgeräumt: Kopfzeile, Fußzeile, Angebotslisten */
+.hdr-actions{gap:.4rem}
+.hdr-link,.hdr-cta,body:not(.pg-leistungen) .hdr-link{background:none;border-color:transparent;color:var(--ink);padding:0 .8rem}
+.hdr-link:hover,.hdr-cta:hover{background:none;border-color:transparent;color:var(--brand)}
+.hdr-link[aria-current="page"],.hdr-cta[aria-current="page"]{border-color:transparent;color:var(--brand)}
+#leistungen{background:none}
+.ft-row>div{background:none;border:0;padding:0;min-height:0}
+.ft-row>.ft-brand{align-items:flex-start;text-align:left}
+.ft-row>.ft-partner{align-items:flex-end;padding:0}
+@media(max-width:64rem){.ft-row{gap:1.8rem}.ft-row>.ft-brand,.ft-row>.ft-partner{align-items:center;text-align:center}}
+.o-sec{padding:4rem 0}
+.o-sec .s-sub{margin-bottom:0}
+.o-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.o-list a{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.15rem 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.o-txt strong{display:block;font:700 1.25rem/1.3 "Bricolage Grotesque",sans-serif}
+.o-txt span{color:var(--muted)}
+.o-price{flex:none;font-weight:600;white-space:nowrap}
+.o-list a:hover strong,.o-list a:hover .o-price{color:var(--brand)}
+.o-reel{padding:3rem 0}
+.o-reel .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem 3rem;flex-wrap:wrap}
+.o-reel .wrap>div{flex:1 1 22rem}
+.o-reel p{margin:0}
+.o-reel h2{margin-bottom:.35em}
+.s-check.o-reel a.btn{background:var(--brand-ink);color:#fff}
+.o-end{border-top:1px solid var(--line)}
+.o-end .cta{margin:0 0 1.6rem}
+.o-end p{margin:0;color:var(--muted)}
+.ab-h{font-size:clamp(1.3rem,3vw,1.7rem)}
+.ab-block ol.steps{margin-top:1rem}
+.ag-next{padding-top:0}
+#telefonleitfaden{padding-top:0}
+.rg-list{margin-top:2rem;max-width:46rem;border-bottom:1px solid var(--line)}
+.rg-list article{padding:1.3rem 0;border-top:1px solid var(--line)}
+.rg-list h2{font-size:1.25rem;margin:0 0 .3rem}
+.rg-list h2 a{color:var(--ink);text-decoration:none}
+.rg-list h2 a:hover{color:var(--brand)}
+.rg-list p{margin:0;color:var(--muted)}
+@media(max-width:44rem){.o-sec{padding:2.6rem 0}.o-reel{padding:2.4rem 0}.o-list a{gap:1rem}.o-txt strong{font-size:1.12rem}.s-two{gap:1.3rem}}
+.cta{align-items:center}
+.s-hgrid .s-photo{justify-self:end}
+@media(max-width:55.99rem){.s-hgrid .s-photo{justify-self:center}}
+.about{padding-bottom:4rem;border-top:0}

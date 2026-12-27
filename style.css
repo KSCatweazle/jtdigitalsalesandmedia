@@ -780,3 +780,6 @@ body:not(.pg-leistungen) .rk-stores{border:0;padding:0;border-radius:0}
 .s-hgrid .s-photo{justify-self:end}
 @media(max-width:55.99rem){.s-hgrid .s-photo{justify-self:center}}
 .about{padding-bottom:4rem;border-top:0}
+.o-img{display:block;width:100%;height:auto;margin-top:1.6rem;border-radius:8px}
+.portrait img{filter:none}
+.o-list{align-self:start}

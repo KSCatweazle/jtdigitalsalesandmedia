@@ -783,3 +783,5 @@ body:not(.pg-leistungen) .rk-stores{border:0;padding:0;border-radius:0}
 .o-img{display:block;width:100%;height:auto;margin-top:1.6rem;border-radius:8px}
 .portrait img{filter:none}
 .o-list{align-self:start}
+/* Bilder: gleiche Ecken und gleicher feiner Rand */
+.o-img,.s-photo,.portrait{border:1px solid var(--line)!important;border-radius:8px!important}

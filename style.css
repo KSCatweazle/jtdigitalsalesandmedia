@@ -848,3 +848,4 @@ h1,h2,h3{letter-spacing:-.015em;font-weight:600}
 /* Kopfzeile: gleicher Hover-Effekt für alle Einträge */
 header .hdr-actions .hdr-link,header .hdr-actions .hdr-cta,header .hdr-actions .menu-btn{transition:color .15s}
 header .hdr-actions .hdr-link:hover,header .hdr-actions .hdr-cta:hover,header .hdr-actions .menu-btn:hover,header .hdr-actions .menu-btn[aria-expanded="true"],header .hdr-actions [aria-current="page"]{color:var(--brand)}
+@media(max-width:44rem){body.has-sel .wa-fab{bottom:calc(6.7rem + env(safe-area-inset-bottom,0px))}}

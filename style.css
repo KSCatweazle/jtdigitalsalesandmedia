@@ -877,3 +877,20 @@ header .hdr-actions .hdr-link:hover,header .hdr-actions .hdr-cta:hover,header .h
 .m-page .wrap>.p-list{max-width:none}
 .faq{display:grid;gap:.8rem;border:0}
 .faq details,.faq details:last-child{margin:0;padding-left:1.3rem;padding-right:1.3rem;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+/* Leistungen: aufklappbare Bereiche */
+.dd-list{display:grid;gap:1rem;margin-top:2.2rem}
+.dd{border:1px solid var(--line);border-radius:8px;background:var(--surface);scroll-margin-top:1.5rem}
+.dd>summary{display:flex;align-items:center;gap:1.5rem;padding:1.5rem 1.6rem;cursor:pointer;list-style:none;border-radius:8px}
+.dd>summary::-webkit-details-marker{display:none}
+.dd>summary::after{content:"";flex:none;width:.6rem;height:.6rem;margin:-.3rem .3rem 0 0;border:solid var(--brand);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s}
+.dd[open]>summary::after{transform:rotate(225deg);margin-top:.3rem}
+.dd>summary:hover h2{color:var(--brand)}
+.dd-t{flex:1;min-width:0}
+.dd-t>span{display:block;color:var(--muted)}
+.m-page .dd h2{margin:0 0 .15rem;font-size:1.5rem;transition:color .15s}
+.dd-p{white-space:nowrap}
+.dd-b{padding:0 1.6rem 1.6rem}
+.dd-b>p{max-width:44rem;margin:0 0 1.2rem}
+.dd-b .p-list{margin-top:0}
+.dd-b .p-list .prod{background:var(--bg)}
+@media(max-width:34rem){.dd>summary{position:relative;display:block;padding:1.15rem 2.9rem 1.15rem 1.1rem}.dd>summary::after{position:absolute;right:1.1rem;top:1.7rem}.dd-p{display:block;margin-top:.35rem}.dd-b{padding:0 .8rem .8rem}.dd-b>p{padding:0 .3rem}}

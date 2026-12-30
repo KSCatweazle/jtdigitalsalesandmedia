@@ -25,7 +25,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261230b">
+<link rel="stylesheet" href="style.css?v=20261230c">
 <style>
 .sh-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0 .4rem}
 .sh-filter button{font:600 .98rem "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;cursor:pointer}
@@ -66,17 +66,15 @@
 </div>
 </header>
 <main id="inhalt">
-<section class="m-page m-top">
+<section class="m-page">
 <div class="wrap">
 <h1>Leistungen und Preise</h1>
-<p>Wählen Sie aus, was Sie interessiert, und schicken Sie mir die Anfrage. Unverbindlich.</p>
-</div>
-</section>
-
-<section class="m-page m-part">
-<div class="wrap">
-<h2 id="reels">Reels</h2>
-<p>Sie schicken mir Ihre Handyclips und bekommen nach 3 Werktagen fertige Reels mit Untertiteln und Musik. Eine Korrektur ist inklusive. Kein Abo.</p>
+<p>Öffnen Sie einen Bereich, wählen Sie aus, was Sie interessiert, und schicken Sie mir die Anfrage. Unverbindlich.</p>
+<div class="dd-list">
+<details class="dd" id="reels">
+<summary><span class="dd-t"><h2>Reels</h2><span>Sie filmen mit dem Handy, ich schneide.</span></span><span class="dd-p">erstes Reel 25&nbsp;€</span></summary>
+<div class="dd-b">
+<p>Sie schicken mir Ihre Handyclips und bekommen nach 3&nbsp;Werktagen fertige Reels mit Untertiteln und Musik. Eine Korrektur ist inklusive. Kein Abo.</p>
 <ul class="p-list">
 <li class="prod" data-item="Reel-Schnitt: Erstes Reel"><div><h3>Ihr erstes Reel</h3><p>Einmaliger Testpreis</p></div><span class="o-price">25&nbsp;€</span><button class="pick" type="button" aria-pressed="false" aria-label="Ihr erstes Reel auswählen">Auswählen</button></li>
 <li class="prod" data-item="Reel-Schnitt: Einzelreel"><div><h3>1 Reel</h3></div><span class="o-price">45&nbsp;€</span><button class="pick" type="button" aria-pressed="false" aria-label="1 Reel auswählen">Auswählen</button></li>
@@ -85,11 +83,10 @@
 <li class="prod" data-item="Reel-Schnitt: 12er-Paket"><div><h3>12 Reels</h3></div><span class="o-price">419&nbsp;€</span><button class="pick" type="button" aria-pressed="false" aria-label="12 Reels auswählen">Auswählen</button></li>
 </ul>
 </div>
-</section>
-
-<section class="m-page m-part">
-<div class="wrap">
-<h2 id="sofort-pakete">Pakete zum Festpreis</h2>
+</details>
+<details class="dd" id="sofort-pakete">
+<summary><span class="dd-t"><h2>Pakete zum Festpreis</h2><span>Postings, Jahresplaner und Website-Check.</span></span><span class="dd-p">ab 39,99&nbsp;€</span></summary>
+<div class="dd-b">
 <ul class="p-list">
 <li class="prod" data-item="10 fertige Postings"><div><h3>10 fertige Postings</h3><p>Im Design Ihres Betriebs, mit Text und Hashtags.</p></div><span class="o-price">179&nbsp;€</span><button class="pick" type="button" aria-pressed="false" aria-label="10 fertige Postings auswählen">Auswählen</button></li>
 <li class="prod" data-item="Instagram-Jahresplaner"><div><h3>Instagram-Jahresplaner</h3><p>52 Ideen für Beiträge, passend zu Ihrem Betrieb und zur Saison.</p></div><span class="o-price">89&nbsp;€</span><button class="pick" type="button" aria-pressed="false" aria-label="Instagram-Jahresplaner auswählen">Auswählen</button></li>
@@ -97,17 +94,19 @@
 <li class="prod" data-item="Website-Check"><div><h3>Website-Check</h3><p>Schriftliche Analyse Ihrer Website mit Vergleich zu drei Mitbewerbern und Verlust-Rechnung in Euro. Persönlich geprüft, keine KI.</p><details class="more sh-more"><summary>Alle Prüfpunkte</summary><ul><li>Handy-Ansicht</li><li>Ladezeit</li><li>Inhalt und Aktualität</li><li>Auffindbarkeit bei Google</li><li>Vertrauen</li><li>Gestaltung und Bedienung</li><li>Wo Sie Kundschaft verlieren</li><li>Kundenweg (Customer Journey)</li><li>Konkurrenz-Vergleich als Ampel-Tabelle</li><li>Verlust-Rechnung in drei Szenarien</li></ul><p class="mini note">Ersetzt keine Rechtsberatung.</p></details></div><span class="o-price">39,99&nbsp;€</span><button class="pick" type="button" aria-pressed="false" aria-label="Website-Check auswählen">Auswählen</button></li>
 </ul>
 </div>
-</section>
-
-<section class="m-page m-part">
-<div class="wrap">
-<h2 id="webprojekte">Projekte nach Angebot</h2>
+</details>
+<details class="dd" id="webprojekte">
+<summary><span class="dd-t"><h2>Websites und Betreuung</h2><span>Neue Website, Onlineshop, Relaunch und Social Media dauerhaft.</span></span><span class="dd-p">nach Angebot</span></summary>
+<div class="dd-b">
 <ul class="p-list">
 <li class="prod" data-item="Social Media"><div><h3>Laufende Social-Media-Betreuung</h3><p>Auftritt und Inhalte für Ihre Kanäle.</p></div><span class="o-price">nach Angebot</span><button class="pick" type="button" aria-pressed="false" aria-label="Laufende Social-Media-Betreuung auswählen">Auswählen</button></li>
 <li class="prod" data-item="Neue Website"><div><h3>Neue Website</h3><p>Für Handy und Rechner, bei Google gut auffindbar.</p></div><span class="o-price">nach Angebot</span><button class="pick" type="button" aria-pressed="false" aria-label="Neue Website auswählen">Auswählen</button></li>
 <li class="prod" data-item="Onlineshop"><div><h3>Onlineshop</h3><p>Mit Zahlung und Versand, einfach selbst zu pflegen.</p></div><span class="o-price">nach Angebot</span><button class="pick" type="button" aria-pressed="false" aria-label="Onlineshop auswählen">Auswählen</button></li>
 <li class="prod" data-item="Relaunch"><div><h3>Relaunch</h3><p>Ihre bestehende Website neu aufgebaut. Inhalte werden übernommen.</p></div><span class="o-price">nach Angebot</span><button class="pick" type="button" aria-pressed="false" aria-label="Relaunch auswählen">Auswählen</button></li>
 </ul>
+</div>
+</details>
+</div>
 </div>
 </section>
 <div class="selbar" id="selbar" hidden>

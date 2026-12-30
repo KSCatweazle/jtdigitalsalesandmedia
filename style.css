@@ -849,3 +849,31 @@ h1,h2,h3{letter-spacing:-.015em;font-weight:600}
 header .hdr-actions .hdr-link,header .hdr-actions .hdr-cta,header .hdr-actions .menu-btn{transition:color .15s}
 header .hdr-actions .hdr-link:hover,header .hdr-actions .hdr-cta:hover,header .hdr-actions .menu-btn:hover,header .hdr-actions .menu-btn[aria-expanded="true"],header .hdr-actions [aria-current="page"]{color:var(--brand)}
 @media(max-width:44rem){body.has-sel .wa-fab{bottom:calc(6.7rem + env(safe-area-inset-bottom,0px))}}
+/* Klare Trennung: Bereiche als eigene Flächen, jede Leistung in eigenem Feld */
+.m-sec{padding:4.5rem 0;border-top:1px solid var(--line)}
+.m-band{margin:0}
+.m-band+.m-sec{border-top:0}
+#social-media,.m-ask{background:var(--surface)}
+.m-ask{padding:2.6rem 0}
+.o-list{display:grid;gap:.8rem}
+.o-list a{padding:1.05rem 1.3rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);transition:border-color .15s}
+#social-media .o-list a{background:var(--bg)}
+.o-list a:hover{border-color:var(--brand)}
+.m-top{padding-bottom:3rem}
+.m-part{padding:3.6rem 0;border-top:1px solid var(--line)}
+.m-part h2{margin-top:0}
+.m-part:nth-of-type(even){background:var(--surface)}
+.p-list{display:grid;gap:.8rem}
+.p-list .prod,.p-list .prod.sel{padding:1.05rem 1.3rem;border:1px solid var(--line);border-radius:8px!important;background:var(--surface)}
+.m-part:nth-of-type(even) .prod{background:var(--bg)}
+.p-list .prod.sel{border-color:var(--brand)}
+#agenturen .m-part{background:rgba(0,0,0,.16);border-top-color:rgba(255,255,255,.2)}
+.rg-list{display:grid;gap:.8rem}
+.rg-list article{margin:0;padding:1.2rem 1.4rem;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.fq-h{margin-top:0;padding-top:2.6rem}
+.faq+.fq-h{margin-top:3rem;border-top:1px solid var(--line)}
+@media(max-width:51.99rem){.m-sec{padding:2.8rem 0}.m-band{margin:0}.m-part{padding:2.6rem 0}.o-list a,.p-list .prod,.p-list .prod.sel{padding:1rem 1.05rem}}
+.m-grid h2{margin-bottom:1.2rem}
+.m-page .wrap>.p-list{max-width:none}
+.faq{display:grid;gap:.8rem;border:0}
+.faq details,.faq details:last-child{margin:0;padding-left:1.3rem;padding-right:1.3rem;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
